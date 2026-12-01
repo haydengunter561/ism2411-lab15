@@ -1,0 +1,39 @@
+# ISM2411 Lab 15 — Aggregate & Chart
+
+**Name:** Hayden Gunter
+
+## Description
+This project uses Python, pandas, Matplotlib, and Seaborn to analyze and visualize cleaned sales data from Lab 14.
+
+## Questions Completed
+- Q1: Total revenue by region
+- Q2: Monthly revenue trends
+- Q3: Order revenue distribution
+- Q4: Custom product category chart
+- Q5: Seaborn visualization
+- Q6: Regional aggregation using `.agg()`
+- Q7: Code organization and comments
+
+## Files
+- `aggregate.py` — Main Python analysis script
+- `data/clean_sales.csv` — Cleaned sales dataset
+- `charts/` — Five generated chart images
+
+## How to Run
+Install the required libraries:
+
+```bash
+python -m pip install pandas matplotlib seaborn
+```
+
+Run the project:
+
+```bash
+python aggregate.py
+```
+
+## Key Findings
+- The South region had the highest revenue at $605,454.95.
+- December had the highest monthly revenue.
+- The South region had the most orders.
+- The North region had the highest average order value.
